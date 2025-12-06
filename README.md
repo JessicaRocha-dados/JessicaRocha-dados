@@ -25,9 +25,7 @@ Sou apaixonada por transformar dados brutos em estratégias de negócio. Minha e
 
 ### 📊 Estatísticas do GitHub
 
-<p align="left">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Estatísticas da Jéssica" />
-</p>
+![Estatísticas da Jéssica](https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark)
 
 ---
 
