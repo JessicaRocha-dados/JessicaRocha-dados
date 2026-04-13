@@ -1,50 +1,47 @@
 # Olá, sou a Jéssica Rocha! 👋
 
-### Cientista de Dados | Marketing Analytics & Business Intelligence
+### **Data Scientist | Marketing & Growth Analytics Specialist**
 
-Sou apaixonada por transformar dados brutos em estratégias de negócio. Minha especialidade é unir a técnica (Python, SQL) com a visão de negócios (Marketing, ROI, KPIs) para gerar valor real.
+Especialista em unir rigor analítico com visão de negócios para otimizar a jornada do cliente e maximizar o retorno sobre investimento (ROAS). Minha missão é transformar dados complexos em dashboards executivos e modelos preditivos que guiam decisões estratégicas de marketing.
 
 ---
 
-### 🛠️ Tech Stack & Ferramentas
+### 🚀 Foco Atual & Projetos
+* **Marketing Attribution & Tracking:** Desenvolvendo um pipeline end-to-end para resolver o problema de atribuição multicanal e perda de cookies (iOS 14+).
+* **Data-Driven Growth:** Focada em métricas de funil, LTV, CAC e segmentação avançada de audiências.
+* **90 Days Data Challenge:** Repositório consolidando 3 meses de imersão técnica em pipelines de dados e BI.
 
-**Linguagens & Banco de Dados:**
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="SQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
+---
+
+### 🛠️ Tech Stack Estratégica
+
+**Linguagens & Modelagem:**
+<div style="display: inline_block">
+  <img align="center" alt="Python" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="SQL" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
+  <img align="center" alt="Pandas" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
+  <img align="center" alt="Scikit-Learn" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg">
 </div>
 
-**Análise & Visualização:**
-<div style="display: inline_block"><br>
-  <img align="center" alt="Pandas" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img align="center" alt="Jupyter" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg">
-  <img align="center" alt="PowerBI" height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
+**Visualização & Tracking:**
+<div style="display: inline_block">
+  <img align="center" alt="PowerBI" height="35" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
+  <img align="center" alt="Excel" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoft-excel/microsoft-excel-original.svg">
+  <img align="center" alt="GA4" height="35" src="https://www.vectorlogo.zone/logos/google_analytics/google_analytics-icon.svg">
 </div>
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 Performance no GitHub
 
-![Estatísticas da Jéssica](https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark)
-
----
-
-### 🚀 Projetos em Destaque
-
-- **[Segmentação de Clientes Olist (Marketing Analytics)](https://github.com/JessicaRocha-dados/olist-customer-segmentation)**
-  - *Estratégia:* Clusterização de clientes usando RFM e K-Means para identificar perfis de consumo.
-  - *Tecnologia:* Python, Scikit-learn, Pandas.
-  - *Impacto:* Criação de personas para estratégias de marketing personalizadas.
+![Estatísticas da Jéssica](https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF)
 
 ---
 
-### 📫 Vamos conectar?
+### 📫 Vamos transformar dados em resultados?
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/jessica-rocha-dados/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:jessic.jsc18@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessica-rocha-dados/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jessic.jsc18@gmail.com)
+
+---
+*"Sem dados, você é apenas mais uma pessoa com uma opinião." – W. Edwards Deming*
