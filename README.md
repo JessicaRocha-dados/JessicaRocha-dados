@@ -36,8 +36,8 @@ Especialista em unir rigor analítico com visão de negócios para otimizar a jo
 ### 📊 Performance no GitHub
 
 <p align="left">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark&hide_border=true&title_color=2563EB&icon_color=2563EB" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JessicaRocha-dados&layout=compact&theme=dark&hide_border=true&title_color=2563EB" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=visionary&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JessicaRocha-dados&layout=compact&theme=visionary&hide_border=true" />
 </p>
 
 ---
