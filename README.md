@@ -16,25 +16,28 @@ Especialista em unir rigor analítico com visão de negócios para otimizar a jo
 ### 🛠️ Tech Stack Estratégica
 
 **Linguagens & Modelagem:**
-<div style="display: inline_block">
-  <img align="center" alt="Python" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="SQL" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="Pandas" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img align="center" alt="Scikit-Learn" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg">
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+</p>
 
 **Visualização & Tracking:**
-<div style="display: inline_block">
-  <img align="center" alt="PowerBI" height="35" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
-  <img align="center" alt="Excel" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoft-excel/microsoft-excel-original.svg">
-  <img align="center" alt="GA4" height="35" src="https://www.vectorlogo.zone/logos/google_analytics/google_analytics-icon.svg">
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoft-power-bi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=google-analytics&logoColor=white" />
+</p>
 
 ---
 
 ### 📊 Performance no GitHub
 
-![Estatísticas da Jéssica](https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF)
+<p align="left">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dark&hide_border=true&title_color=2563EB&icon_color=2563EB" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JessicaRocha-dados&layout=compact&theme=dark&hide_border=true&title_color=2563EB" />
+</p>
 
 ---
 
