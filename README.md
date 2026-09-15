@@ -1,8 +1,8 @@
 # Olá, sou a Jéssica Rocha! 👋
 
-### **Data Scientist | Marketing & Growth Analytics Specialist**
+**Data Science Graduate | Foco em Engenharia de Dados & Marketing Analytics**
 
-Especialista em unir rigor analítico com visão de negócios para otimizar a jornada do cliente e maximizar o retorno sobre investimento (ROAS). Minha missão é transformar dados complexos em dashboards executivos e modelos preditivos que guiam decisões estratégicas de marketing.
+Recém-formada no CST em Ciência de Dados e profissional autônoma estruturando métricas para clientes de tráfego pago. Minha jornada atual é dedicada a solidificar minha base técnica em linguagens como Python e SQL, unindo a vontade de aprender com a visão de negócios. Movida pelo autodidatismo, busco sempre evoluir na prática — investigando problemas, criando meus próprios desafios e documentando meus erros e acertos para transformar dados em soluções reais.
 
 ---
 
