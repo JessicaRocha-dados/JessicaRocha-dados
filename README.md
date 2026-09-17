@@ -8,7 +8,7 @@ Minha jornada atual é dedicada a construir fundações técnicas sólidas em nu
 
 ---
 
-### 🚀 Foco Atual & Projetos
+### Projetos
 
 *   **[Engenharia-de-Tracking-Martech](link-do-repositorio):** (Projeto Ativo) Construindo um pipeline de ponta a ponta (ELT) para ingestão e tratamento de dados do GA4 e CRM. Aplicando a **Arquitetura Medalhão (Bronze, Silver e Gold)** e conceitos de **FinOps** utilizando Python (Pandas) e Google BigQuery.
 *   **90 Days Data Challenge:** Repositório que consolida 3 meses de imersão técnica intensiva estruturando minha base analítica em SQL, Excel, Python e Power BI.
@@ -16,7 +16,7 @@ Minha jornada atual é dedicada a construir fundações técnicas sólidas em nu
 
 ---
 
-### 🛠️ Tech Stack Estratégica
+###  Tech Stack Estratégica
 
 **Engenharia de Dados & Nuvem:**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -33,15 +33,15 @@ Minha jornada atual é dedicada a construir fundações técnicas sólidas em nu
 
 ---
 
-### 📊 Performance no GitHub
+###  Performance no GitHub
+
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=JessicaRocha-dados&show_icons=true&theme=dracula&hide_border=true" height="150" alt="Estatísticas do GitHub"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JessicaRocha-dados&theme=dracula&hide_border=true" height="150" alt="Streak do GitHub"/>
 </p>
 
 ---
 
-### 📫 Vamos transformar dados em resultados?
+###  Vamos transformar dados em resultados?
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessica-rocha-dados/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jessic.jsc18@gmail.com)
 
