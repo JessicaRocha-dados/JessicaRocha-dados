@@ -2,17 +2,15 @@
 
 **Data Science Graduate | Foco em Engenharia de Dados & MarTech**
 
-Recém-formada no CST em Ciência de Dados, com background como profissional autônoma estruturando métricas para clientes de tráfego pago. Minha vivência com os desafios reais do marketing digital — como atribuição multicanal e perda de cookies — me levou a mergulhar na **Engenharia de Dados**.
+Formada no CST em Ciência de Dados, com background como profissional autônoma estruturando métricas e tracking para clientes de tráfego pago. Minha vivência com os desafios reais do marketing digital — como atribuição multicanal, privacidade e perda de sinais — me levou a mergulhar na **Engenharia de Dados**.
 
-Minha jornada atual é dedicada a construir fundações técnicas sólidas em nuvem e arquitetura de dados. Movida pela prática, gosto de estruturar pipelines escaláveis, integrar APIs e documentar meus erros e acertos de forma transparente enquanto busco minha primeira oportunidade como Engenheira de Dados Júnior.
+Minha jornada atual é dedicada a consolidar fundações técnicas sólidas em nuvem, arquitetura de dados e DataOps. Movida pela prática, foco em estruturar pipelines confiáveis, automatizar validações de qualidade de dados e documentar meus erros e acertos de forma transparente enquanto busco oportunidades como **Engenheira de Dados Júnior** ou **Analytics Engineer**.
 
 ---
 
-### Projetos
-
-*   **[Engenharia-de-Tracking-Martech](link-do-repositorio):** (Projeto Ativo) Construindo um pipeline de ponta a ponta (ELT) para ingestão e tratamento de dados do GA4 e CRM. Aplicando a **Arquitetura Medalhão (Bronze, Silver e Gold)** e conceitos de **FinOps** utilizando Python (Pandas) e Google BigQuery.
-*   **90 Days Data Challenge:** Repositório que consolida 3 meses de imersão técnica intensiva estruturando minha base analítica em SQL, Excel, Python e Power BI.
-*   **Data-Driven Growth:** Estudos focados em métricas de funil, LTV, CAC e segmentação avançada de audiências para tráfego pago.
+### Projetos em Destaque
+* **Engenharia-de-Tracking-Martech:** Arquitetura ponta a ponta de rastreamento e dados (60 dias) unindo GTM Web e Server-Side (sGTM/Stape), GA4, Consent Mode v2, BigQuery (Arquitetura Medallion e Star Schema), PySpark/Databricks (Delta Lake), RFM/Lead Scoring e CI/CD no GitHub Actions com autenticação OIDC e *Circuit Breaker* automatizado — com custo de nuvem otimizado (FinOps).
+* **90 Days Data Challenge:** Repositório que consolida 3 meses de imersão técnica intensiva estruturando base analítica em SQL, Excel, Python e Power BI.
 
 ---
 
@@ -20,16 +18,21 @@ Minha jornada atual é dedicada a construir fundações técnicas sólidas em nu
 
 **Engenharia de Dados & Nuvem:**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=google&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 **Analytics & Tracking:**
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![GA4](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=google%20analytics&logoColor=white)
 ![GTM](https://img.shields.io/badge/GTM-2496ED?style=for-the-badge&logo=google&logoColor=white)
+
 
 ---
 
